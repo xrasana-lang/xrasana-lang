@@ -34,6 +34,7 @@ I am open to **junior, graduate, and associate opportunities** in data engineeri
 - [Data Science Application](https://www.credly.com/badges/ffdeb191-2dde-4420-a5d3-ac11a2a27c97/public_url)
 - [Data Science Modeling](https://www.credly.com/badges/0636c3a2-2c0e-44d0-abd5-05fd6ba0f7fa/public_url)
 - [Deep Learning Fundamentals Lab – Introductory](https://www.credly.com/badges/eb42435e-1faa-4891-af37-cb994030311d/public_url)
+- [Deep Learning Fundamentals – Intermediate](https://www.credly.com/badges/dd1f34f0-fad2-4239-8b8f-bd997c8a7922/public_url)
 
 ## Technical skills
 
