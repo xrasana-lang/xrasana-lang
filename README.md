@@ -1,37 +1,59 @@
 # Hi, I'm Xolani Rasana
 
-## Data Engineering | Analytics Engineering | Python | SQL | Data Quality
+## Data Engineer | Analytics Engineer | Data Quality
 
-I’m transitioning from analytical chemistry into data engineering and analytics engineering, bringing 14+ years of experience in pharmaceutical data interpretation, quality-focused investigation, documentation, and work in regulated environments.
+I am transitioning from analytical chemistry into data engineering and analytics engineering, bringing **14+ years of experience in pharmaceutical data interpretation, quality-focused investigation, technical documentation, and regulated working environments**.
 
-I build practical, reproducible workflows for **data ingestion, cleaning, validation, transformation, databases, and analytics**. I’m currently developing my skills in **Docker, Airflow, dbt, AWS, PySpark, and Databricks**.
+I build practical, reproducible workflows that connect:
 
-I’m open to junior, graduate, and associate opportunities in:
+- Data ingestion and API integration
+- Data cleaning, validation, and quality investigation
+- PostgreSQL and analytical data warehouses
+- SQL and dbt transformation models
+- Workflow orchestration and pipeline operations
+- Statistical analysis and machine learning
 
-- Data Engineering and ETL
-- Analytics Engineering
-- Data Quality
-- SQL and BI
-- Data Analysis
+I am open to **junior, graduate, and associate opportunities** in data engineering, analytics engineering, data quality, SQL/BI, and data analysis.
 
 ## Featured projects
 
-- **[Pharma Data Pipeline](https://github.com/xrasana-lang/pharma-data-pipeline)** — A pharmaceutical inventory and waste data-quality pipeline covering profiling, cleaning, validation, and traceable data-quality decisions.
-- **[Nairobi Air Quality Time-Series Modelling](https://github.com/xrasana-lang/Nairobi_air_quality_time_series_modeling)** — MongoDB ingestion, reusable wrangling, time-series feature engineering, chronological validation, and AR/ARMA modelling.
-- **[Nepal Earthquake Damage Classification](https://github.com/xrasana-lang/Predicting_Earthquake_Damage_Classification_Models)** — DuckDB and SQL joins, reusable preparation, classification models, evaluation, and responsible demographic analysis.
-- **[Buenos Aires Price Prediction](https://github.com/xrasana-lang/Buenos_Aires_price_prediction_using_Linear_Regression)** — An end-to-end modelling workflow with cleaning, feature engineering, regularisation, model comparison, and documented limitations.
+### Data engineering and data quality
+
+- **[SARB Exchange Rate Warehouse](https://github.com/xrasana-lang/SARB-Exchange-Rate-Warehouse)** — A revision-aware South African macroeconomic warehouse with incremental ingestion, PostgreSQL, S3-compatible raw storage, dbt models, Prefect orchestration, Docker, GitHub Actions, operational audit records, and automated data-quality testing.
+- **[Pharma Data Pipeline](https://github.com/xrasana-lang/pharma-data-pipeline)** — A reproducible pharmaceutical inventory and waste-data quality pipeline covering profiling, cleaning, validation, traceable quality decisions, and documentation.
+- **[Nepal Earthquake Damage Classification](https://github.com/xrasana-lang/Predicting_Earthquake_Damage_Classification_Models)** — A DuckDB and SQL data pipeline combining reusable preparation, classification modeling, evaluation, and responsible demographic analysis.
+
+### Analytics and machine learning
+
+- **[Buenos Aires Price Prediction](https://github.com/xrasana-lang/Buenos_Aires_price_prediction_using_Linear_Regression)** — An end-to-end apartment-price modeling workflow using data cleaning, feature engineering, baseline comparison, linear regression, Ridge, Lasso, and cross-validation. The final Lasso model reduced test RMSE by **39.5% versus the baseline**, with an R² of **0.63**.
+- **[Nairobi Air Quality Time-Series Modeling](https://github.com/xrasana-lang/Nairobi_air_quality_time_series_modeling)** — A MongoDB-to-pandas workflow with time-series feature engineering, chronological validation, and AR/ARMA modeling.
+- **[Mexico Real Estate Analysis](https://github.com/xrasana-lang/Mexico_real_estate_analysis)** — A reproducible data-cleaning and exploratory-analysis workflow for inconsistent Mexican property-listing exports.
+
+## WorldQuant University credentials
+
+- [Data Science Application](https://www.credly.com/badges/ffdeb191-2dde-4420-a5d3-ac11a2a27c97/public_url)
+- [Data Science Modeling](https://www.credly.com/badges/0636c3a2-2c0e-44d0-abd5-05fd6ba0f7fa/public_url)
+- [Deep Learning Fundamentals Lab – Introductory](https://www.credly.com/badges/eb42435e-1faa-4891-af37-cb994030311d/public_url)
 
 ## Technical skills
 
-**Languages:** Python, SQL  
-**Data engineering:** ETL, data pipelines, data quality, databases, Docker, Apache Airflow  
-**Analytics:** pandas, scikit-learn, time-series modelling, statistical analysis  
-**Currently learning:** dbt, AWS, PySpark, Databricks
+**Languages:** Python, SQL
 
-## Certifications
+**Data engineering:** ETL, data pipelines, data quality, PostgreSQL, dbt, Prefect, Docker, GitHub Actions, DuckDB, MongoDB
 
-- [Data Science Application — WorldQuant University](https://www.credly.com/badges/ffdeb191-2dde-4420-a5d3-ac11a2a27c97/public_url)
-- [Data Science Modeling — WorldQuant University](https://www.credly.com/badges/0636c3a2-2c0e-44d0-abd5-05fd6ba0f7fa/public_url)
-- [Deep Learning Fundamentals Lab – Introductory — WorldQuant University](https://www.credly.com/badges/eb42435e-1faa-4891-af37-cb994030311d/public_url)
+**Analytics and modeling:** pandas, NumPy, scikit-learn, statistical analysis, time-series modeling, regression, classification, model evaluation
 
-I’m focused on building reliable data workflows that connect **ingestion, storage, transformation, testing, orchestration, and analytics**—with the same attention to evidence and data quality that I developed in pharmaceutical chemistry.
+**Development practices:** reproducible workflows, testing, documentation, data lineage, validation, incremental processing, Git, CI
+
+**Currently developing:** Apache Airflow, AWS, PySpark, Databricks, and production monitoring
+
+## What I care about
+
+I am particularly interested in building data systems that are **reliable, explainable, testable, and useful to decision-makers**. My pharmaceutical background has shaped how I approach data work: define the evidence, investigate anomalies, document assumptions, validate results, and make limitations visible.
+
+I am currently focused on strengthening my experience in production data engineering, analytics engineering, cloud platforms, and operational data quality.
+
+## Connect
+
+- [GitHub](https://github.com/xrasana-lang)
+- Open to data engineering, analytics engineering, data quality, and data analysis opportunities
